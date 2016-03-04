@@ -14,7 +14,9 @@ Since many PeopleSoft customization rely on PeopleCode to accomplish the majorit
 
 The current available PeopleSoft customized are summarized below.
 
-Budget Equation Engine - University of Wisconsin-Madison - Eric Gentz (eric.gentz@wisc.edu) 
+|Customization Name| University/School|Contact|
+|---------------------|------------------------------|------------------------------------|
+|Budget Equation Engine|University of Wisconsin-Madison|Eric Gentz (eric.gentz@wisc.edu)|
 
 # Become a Contributor
 
