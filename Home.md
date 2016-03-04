@@ -8,6 +8,8 @@ Each customization will begin with a folder in GitHub. The project folder will c
 
 When the software is downloaded, the user is responsible for installing, converting the custom PeopleSoft objects to local naming standards, testing, and deploying the software to the local PeopleSoft environments.
 
+Since many PeopleSoft customization rely on PeopleCode to accomplish the majority of work, individual PeopleCode files of important logic should be provided in addition to the full project. When there are bug fixes and new features added, organizations that have already downloaded and installed the full project may only need to add the new PeopleCode.
+
 # Customization List
 
 The current available PeopleSoft customized are summarized below.
@@ -15,3 +17,5 @@ The current available PeopleSoft customized are summarized below.
 Budget Equation Engine - University of Wisconsin Madison - Eric Gentz (eric.gentz@wisc.edu) 
 
 # Become a Contributor
+
+If your organization wants to contribute a PeopleSoft customization for Financial Aid, please contact Eric Gentz at eric.gentz@wisc.edu.
